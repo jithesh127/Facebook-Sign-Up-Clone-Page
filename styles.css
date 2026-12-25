@@ -118,3 +118,29 @@ a{
     padding-top: 8px;
     padding-bottom: 20px;
 }
+
+/* Prominent educational notice and static, non-interactive preview */
+.education-notice {
+    box-sizing:border-box; width:100%; padding:18px 24px;
+    background:#fff4d6; border-bottom:2px solid #d49b22;
+    color:#3b2b08; text-align:center; font:14px/1.5 Arial,sans-serif;
+}
+.education-notice strong { display:block; font-size:16px; }
+.education-notice p { max-width:900px; margin:6px auto 0; }
+.main-div { width:100%; box-sizing:border-box; }
+.signup-form { box-sizing:border-box; max-width:480px; width:calc(100% - 32px); padding:0 16px 20px; }
+.preview-field {
+    box-sizing:border-box; width:100%; padding:11px; margin-bottom:10px;
+    border:1px solid #ccc; border-radius:5px; background:#f5f6f7;
+    color:#777; font-size:14px;
+}
+.preview-row { display:flex; justify-content:space-between; gap:8px; margin:8px 0 16px; }
+.preview-row span { flex:1; padding:10px 6px; border:1px solid #ccc; border-radius:5px; color:#777; font-size:13px; text-align:center; }
+.demo-copy { margin-top:14px; color:#555; font-size:13px; line-height:1.5; }
+.signup-btn { display:block; padding:10px 20px; background:#d8e8d4; color:#345; border-radius:5px; font-size:16px; }
+.project-footer { padding:20px; text-align:center; color:#666; font:13px Arial,sans-serif; }
+.project-footer a { color:#1877f2; }
+@media (max-width:520px) {
+    .signup-form { width:calc(100% - 20px); }
+    .preview-row { flex-wrap:wrap; }
+}
