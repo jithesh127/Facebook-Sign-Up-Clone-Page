@@ -1,31 +1,32 @@
-# Facebook-Inspired Sign-Up Form | Frontend Project
+# Social Network Sign-Up UI Concept — Educational Project
 
-A frontend practice project recreating a sign-up form layout to practise form design, input handling, and client-side validation.
+A static front-end interface exercise created to practise HTML structure, CSS styling, and layout design.
 
-> **Educational project only.** This is not affiliated with or endorsed by Facebook. It does not create accounts or provide real authentication.
+> **IMPORTANT — EDUCATIONAL PROJECT ONLY.** This is an independent personal learning exercise. It is **not** the official Facebook website and is **not affiliated with, endorsed by, or associated with Facebook or Meta Platforms, Inc.** Facebook and Meta are trademarks of their respective owners.
 
 ## Technologies
-**HTML5 · CSS3 · JavaScript · jQuery · jQuery Validation Plugin**
+- HTML5
+- CSS3
 
-## Features
-- Sign-up form fields for name, mobile number, password, date of birth, and gender.
-- Required-field validation.
-- First-name minimum-length validation (5 characters).
-- Custom validation messages to guide form input.
+## Interface concepts
+- Account form page layout
+- Static field and selection placeholders
+- Typography, spacing, and alignment
+- Responsive styling
 
-## Implementation Focus
-- Structuring form elements with HTML.
-- Styling the interface with CSS.
-- Using JavaScript and jQuery for client-side interactions.
-- Applying validation rules to improve input feedback.
+## Privacy and functionality
+- Static visual preview only.
+- No working sign-up, login, or form submission.
+- No interactive fields accepting personal details.
+- No client-side validation or data processing.
+- Does not collect, store, or transmit personal information.
+- No connection to Facebook, Meta, or any account service.
 
-## Run Locally
+**Do not enter personal information on this demo.**
+
+## Run locally
 1. Clone or download this repository.
-2. Open the project folder.
-3. Open `index.html` in a web browser.
+2. Open `index.html` in a browser.
 
-## Scope & Limitations
-This is a client-side demonstration only. It has no backend integration, account storage, or authentication. Do not enter real personal information.
-
----
-Created by **Jithesh D** · [GitHub Profile](https://github.com/jithesh127)
+## Author
+Created as a personal learning exercise by [Jithesh D](https://github.com/jithesh127).
